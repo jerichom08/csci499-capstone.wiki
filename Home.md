@@ -2,10 +2,6 @@
 
 A 2D puzzle platformer built in Godot 4.6.1
 
-## Getting Started
-- Setup Guide
-- How to Run the Game
-
 ## Contributing
 - Contributing Guide
 - Branching & PR Workflow
